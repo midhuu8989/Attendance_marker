@@ -1,0 +1,5 @@
+streamlit>=1.41
+transformers>=4.40
+torch
+soundfile
+rapidfuzz
